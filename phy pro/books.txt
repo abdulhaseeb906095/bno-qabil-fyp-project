@@ -1,0 +1,23 @@
+Introduction to Python | Mark Lutz
+Computer Networks | Andrew S. Tanenbaum
+Operating System Concepts | Abraham Silberschatz
+Database System Concepts | Henry F. Korth
+Discrete Mathematics | Kenneth Rosen
+Artificial Intelligence: A Modern Approach | Stuart Russell
+Data Structures and Algorithms in Python | Michael T. Goodrich
+Clean Code | Robert C. Martin
+Design Patterns: Elements of Reusable Object-Oriented Software | Erich Gamma
+Principles of Compiler Design | Alfred V. Aho
+Cryptography and Network Security | William Stallings
+Web Development with Django | Adrian Holovaty
+Machine Learning Yearning | Andrew Ng
+Algorithm Design | Jon Kleinberg
+Software Engineering (A Practitioner’s Approach) | Roger S. Pressman
+Computer Organization and Design | David A. Patterson
+Numerical Methods | Richard L. Burden
+Signals and Systems | Alan V. Oppenheim
+Digital Logic and Computer Design | M. Morris Mano
+Embedded Systems Design | Frank Vahid
+Object Oriented Analysis and Design | Grady Booch
+we are family | aziza
+yh | y
